@@ -13,3 +13,7 @@ vivado*.log
 # Goes in Releases, not git history
 *.bit
 *.gds
+
+*.vvp
+*.vcd
+!results/**/*.log

@@ -1,0 +1,3 @@
+﻿VCD info: dumpfile tb_tx_byte.vcd opened for output.
+PASS: sent 0x35 correctly
+tb/tb_tx_byte.v:64: $finish called at 1680000 (1ps)
