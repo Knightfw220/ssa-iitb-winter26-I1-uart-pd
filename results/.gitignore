@@ -1,0 +1,9 @@
+*.def
+*.odb
+*.spef
+*.gds
+*.lyt
+*.ys
+*.v
+*.vvp
+*.vcd
